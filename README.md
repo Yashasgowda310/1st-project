@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 🚗 Vehicle Fuel Efficiency Prediction Using Machine Learning
 
 A complete end-to-end machine learning project for predicting vehicle fuel efficiency (MPG) using regression algorithms. This project demonstrates the entire ML pipeline from data preprocessing to model deployment with an interactive Streamlit dashboard.
@@ -645,3 +646,6 @@ For issues, questions, or suggestions:
 **Happy Learning! 🚀**
 
 Last Updated: June 2026
+=======
+# 1st-project
+>>>>>>> 1e95fc3555f2620bfc7e161330b337c5bd896ede
